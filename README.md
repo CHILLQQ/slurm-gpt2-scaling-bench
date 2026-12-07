@@ -39,7 +39,7 @@ Software: PyTorch <version>, CUDA <version>, transformers <version>
 ![Weak scaling results](scaling.png)
 
 ## Results
-
 | GPUs | Nodes | Tokens/s | Efficiency |
 |------|-------|----------|------------|
-|      |       |          |            |
+| 1    | 1     | 31,918   | 100.0%     |
+| 2    | 1     | 64,452   | 101.0%     |
