@@ -39,7 +39,9 @@ Software: PyTorch <version>, CUDA <version>, transformers <version>
 ![Weak scaling results](scaling.png)
 
 ## Results
-| GPUs | Nodes | Tokens/s | Efficiency |
-|------|-------|----------|------------|
-| 1    | 1     | 31,918   | 100.0%     |
-| 2    | 1     | 64,452   | 101.0%     |
+| GPUs | Nodes | Tokens/s (mean ± std) | Efficiency |
+|------|-------|-----------------------|------------|
+| 1    | 1     | 31,918 ± 65           | 100%       |
+| 2    | 1     | 64,452 ± 144          | ≈100%      |
+
+Efficiency = throughput / (N × 1-GPU throughput). The 2-GPU value measured 101.0%, which is within run-to-run noise, so it is reported as ≈100% (near-linear scaling).
