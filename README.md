@@ -34,6 +34,10 @@ Edit `--nproc_per_node` to match `--gres`. Settings used: `--bs 16 --seq 1024 --
 Hardware: <GPU model, GPUs/node, interconnect>
 Software: PyTorch <version>, CUDA <version>, transformers <version>
 
+## Weak scaling (GPT-2, A100-PCIE-40GB)
+
+![Weak scaling results](scaling.png)
+
 ## Results
 
 | GPUs | Nodes | Tokens/s | Efficiency |
