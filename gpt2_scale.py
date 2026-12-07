@@ -27,7 +27,8 @@ cfg = GPT2Config(**CFGS[a.size])
 model = GPT2LMHeadModel(cfg).to(dev)
 nparams = sum(p.numel() for p in model.parameters())
 model = DDP(model, device_ids=[local])
-opt = torch.optim.AdamW(model.parameters(), lr=1e-4, fused=True)
+fused_ok = tuple(int(v) for v in torch.__version__.split("+")[0].split(".")[:2]) >= (2, 0)
+opt = torch.optim.AdamW(model.parameters(), lr=1e-4, **({"fused": True} if fused_ok else {}))
 x = torch.randint(0, cfg.vocab_size, (a.bs, a.seq), device=dev)
 
 def step():
