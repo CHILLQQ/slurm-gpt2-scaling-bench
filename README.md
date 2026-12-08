@@ -29,4 +29,4 @@ Forward, backward, gradient all-reduce and AdamW update on one reused synthetic 
 | 1    | 1     | 31,918 ± 65           | 100%       |
 | 2    | 1     | 64,452 ± 144          | ≈100%      |
 
-Efficiency = throughput / (N × 1-GPU throughput). The 2-GPU value measured 101.0%, which is within run-to-run noise, so it is reported as ≈100% (near-linear scaling).
+Efficiency = throughput / (N × 1-GPU throughput). The 2-GPU value measured 101.0%, which is within run-to-run noise, so it is reported as ≈100% (near-linear scaling). 4-GPU run was submitted, but got stuck in queue.
